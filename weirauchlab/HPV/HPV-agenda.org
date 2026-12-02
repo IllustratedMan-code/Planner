@@ -11,11 +11,13 @@
 - Deseq2 code: https://tfinternal.research.cchmc.org/gitlab/mixtape_pipelines/pipelines/differential-expression-rnaseq/-/tree/master/wrl-deganalysis/assets/report_templates/deseq2
 
 ** TODO Pairwise RELI ChIP-seq [0/2]
+- use Phil's RELI2 for this
 - [ ] RELI each sample against each sample for each protein and celltype
   for each strain
 - [ ] % Overlap heatmap
 
 ** TODO Pairwise RELI ATAC-seq
+- [ ] use Phil's RELI2 for this
 - [ ] RELI each sample against each sample for each protein and celltype
   for each strain
 - [ ] % Overlap heatmap
