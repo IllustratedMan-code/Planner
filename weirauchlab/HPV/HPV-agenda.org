@@ -1,6 +1,26 @@
 #+title: Agenda for HPV paper
 
-* Analysis [0/3]
+* Analysis [0/2]
+
+** Genome browser
+- Molly will do
+
+** MPRA design
+- union of all chip seq peaks
+  - start will all vtrs together
+  - by strain (maybe)
+  - HPV16 HCT116
+  - also all peaks
+  - summary of peak sizes
+    - how many peaks
+    - plot a histogram of peak widths
+    - mean, median
+  - what is the size of this peak set?
+  - number of variants in gwas catalog overlapping peak set
+  - potentially limit to just cancers
+  - subcategory for HPV associated categories
+  - "disease" selector in reli
+
 
 ** TODO RNA-seq
 - [X] Find DEGs relative to control by celltype (Flp vs TREX), then
@@ -10,11 +30,9 @@
 - [ ] Spark plots
 - Deseq2 code: https://tfinternal.research.cchmc.org/gitlab/mixtape_pipelines/pipelines/differential-expression-rnaseq/-/tree/master/wrl-deganalysis/assets/report_templates/deseq2
 
-** TODO Pairwise RELI ChIP-seq [0/2]
+** Pairwise RELI ChIP-seq [0/0]
 - use Phil's RELI2 for this
-- [ ] RELI each sample against each sample for each protein and celltype
-  for each strain
-- [ ] % Overlap heatmap
+- Redo Molly's all by all analysis
 
 ** TODO Pairwise RELI ATAC-seq
 - [ ] use Phil's RELI2 for this
@@ -22,6 +40,9 @@
   for each strain
 - [ ] % Overlap heatmap
 
+
+** Phenotype RELI
+- HPV16 callout
 
 ** HOMER de novo motif enrichment analysis on the E2 ChIP-seq peaks
 - Known consensus is ACCGNNCGGT and ACCGNNNNCGGT
